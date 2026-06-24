@@ -1,0 +1,214 @@
+@charset "utf-8";
+* {
+	font-family: 微软雅黑, Arial;
+	color: #333333;
+	line-height: 1.7;
+}
+body {
+	margin: 0px;
+	padding: 0px;
+	background-color: #E1E1E1;
+}
+a:link, a:visited {
+	color: #333333;
+	text-decoration: none;
+}
+a:hover, a:active {
+	color: #0079c9;
+	text-decoration: none;
+	font-weight: 500;
+}
+.box1002 {
+	margin: 0 auto;
+	width: 1002px;
+}
+.clearfix {
+	clear: both;
+}
+ul {
+	margin-top: 0;
+	padding: 0;
+	list-style-type: none;
+}
+/* 顶部 */
+.header-top-wrap {
+	background-color: #1C1C1C;
+}
+header #top {
+	height: 40px;
+	line-height: 40px;
+}
+#top span {
+	color: #cccccc;
+	line-height: 40px;
+}
+#top .phone {
+	float: right;
+	color: #cccccc;
+	line-height: 40px;
+}
+#top .phone img {
+	vertical-align: middle;
+	margin-left: 5px;
+}
+#top a.reg {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 2px 14px;
+	font-size: 12px;
+	line-height: 22px;
+	vertical-align: middle;
+	background-color: #5ba3d9;
+	color: #ffffff;
+}
+#top a.reg:link, #top a.reg:visited {
+	color: #ffffff;
+}
+#top a.login {
+	display: inline-block;
+	margin-left: 2px;
+	padding: 2px 14px;
+	font-size: 12px;
+	line-height: 22px;
+	vertical-align: middle;
+	background-color: #b5b5b5;
+	color: #333333;
+}
+#top a.login:link, #top a.login:visited {
+	color: #333333;
+}
+/* 导航 */
+.header-nav-wrap {
+	background-color: #ffffff;
+	border-top: 2px #E2E2E2 solid;
+}
+header nav {
+	height: 95px;
+	display: flex;
+	align-items: center;
+}
+nav #logo {
+	width: 268px;
+	flex-shrink: 0;
+}
+nav #logo img {
+	display: block;
+}
+nav #menu {
+	flex: 1;
+	min-width: 0;
+	height: 95px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+#menu ul {
+	display: flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	height: 95px;
+}
+#menu ul li {
+	flex-shrink: 0;
+	margin-right: 2px;
+	margin-left: 2px;
+	list-style-type: none;
+	line-height: 35px;
+	font-size: 16px;
+}
+#menu ul li.navline {
+	width: 14px;
+	height: 35px;
+	line-height: 35px;
+	text-align: center;
+	color: #cccccc;
+	font-size: 16px;
+}
+#menu ul li.navline::before {
+	content: "/";
+}
+#menu a {
+	font-size: 16px;
+	line-height: 35px;
+	display: block;
+	padding-left: 5px;
+	padding-right: 5px;
+	text-decoration: none;
+	white-space: nowrap;
+}
+#menu a:hover, #menu a:active {
+	background-image: url(images/line_navblue.png);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+}
+#menu .active {
+	background-image: url(images/line_navblue.png);
+	background-repeat: repeat-x;
+	background-position: left bottom;
+	color: #0079c9;
+	font-weight: 600;
+}
+/* 横幅 */
+header #banner {
+	clear: both;
+	margin-right: auto;
+	margin-left: auto;
+	width: 1002px;
+	overflow: hidden;
+}
+/* 底部 */
+footer {
+	background-color: #000000;
+	clear: both;
+	width: 100%;
+	height: auto;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+footer .box1002 {
+	overflow: hidden;
+	display: flex;
+	align-items: center;
+}
+footer #logofooter {
+	flex-shrink: 0;
+	width: 230px;
+	background-color: #ffffff;
+	padding: 6px 10px;
+}
+footer #info {
+	flex: 1;
+	margin-top: 0px;
+	margin-left: 20px;
+	margin-right: 15px;
+}
+footer #info p {
+	color: #cccccc;
+	font-size: 11px;
+}
+#info p a {
+	color: #cccccc;
+	font-size: 11px;
+}
+#info p a:hover, #info p a:active {
+	color: #cccccc;
+	font-weight: normal;
+	text-decoration: underline;
+}
+footer #icon {
+	flex-shrink: 0;
+	text-align: right;
+}
+footer #icon .link-box {
+	display: inline-flex;
+	align-items: center;
+}
+footer #icon .link-sep {
+	height: 42px;
+	width: auto;
+	margin: 0 12px;
+	vertical-align: middle;
+}
+footer #icon .link-box img:not(.link-sep) {
+	vertical-align: middle;
+}

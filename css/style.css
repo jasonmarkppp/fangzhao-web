@@ -1,0 +1,109 @@
+@charset "utf-8";
+@import url("common.css");
+
+/*  横幅 */
+header #banner {
+	height: 276px;
+	margin-top: 5px;
+	margin-bottom: 0;
+}
+/*  主体 */
+main {
+	width: 1002px;
+	margin-top: 0px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-bottom: 5px;
+	border-top: 4px #1C1C1C solid;
+	height: auto;
+	background-color: #ffffff;
+}
+/* 主体上半部分 */
+main #maintop {
+	margin-top: 10px;
+	margin-bottom: 10px;
+	height: auto;
+}
+main #notice {
+	width: 283px;
+	float: left;
+	height: 320px;
+	margin-left: 5px;
+}
+#notice .box a {
+	color: #ffffff;
+}
+main #news {
+	width: 388px;
+	float: left;
+	margin-right: 20px;
+	margin-left: 20px;
+	height: 320px;
+}
+main #about {
+	width: 280px;
+	float: right;
+	height: 320px;
+	margin-right: 5px;
+}
+.boxtitle {
+	border-bottom: 1px #000000 solid;
+	height: 30px;
+	color: #222222;
+	font-weight: bold;
+	padding-left: 10px;
+}
+.box {
+	margin-top: 10px;
+	margin-bottom: 10px;
+	font-size: 12px;
+}
+#news .box img {
+	margin-right: 10px;
+	margin-bottom: 10px;
+}
+.newslist {
+	clear: both;
+}
+.newslist li {
+	border-bottom: 1px dashed #cccccc;
+	height: 27px;
+	margin-right: 5px;
+}
+.newslist a {
+	display: inline-block;
+	width: 280px;
+	white-space: nowrap;
+	overflow: hidden;
+	-ms-text-overflow: ellipsis;
+	text-overflow: ellipsis;
+	line-height: 27px;
+}
+.newslist .rightdiv {
+	float: right;
+	clear: both;
+	line-height: 27px;
+}
+main #service {
+	width: 1002px;
+	height: 264px;
+	margin-top: 10px;
+	margin-right: auto;
+	margin-left: auto;
+	background-image: url(images/bg_service.jpg);
+	clear: left;
+}
+#service h4 {
+	color: #ffffff;
+	text-align: center;
+	line-height: 50px;
+}
+#service ul li {
+	text-align: center;
+	float: left;
+	width: 20%;
+}
+#service li p {
+	font-size: 12px;
+	color: #ffffff;
+}
